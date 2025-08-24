@@ -29,7 +29,7 @@ I disabled public access blocks for bucket policies to ensure it works. My instr
 
 ### My CloudFront Setup for Better Performance
 
-I added a CloudFront distribution named `cloudlaunch` to enhance my website with HTTPS and global caching. I configured it to use the origin `cloudlaunch-site-bucket-edionsenyene.s3-website-us-east-1.amazonaws.com`. I set the viewer protocol policy to redirect HTTP to HTTPS (I confirmed this in the behaviors tab) and set the default root object to `index.html`. The CloudFront URL is https://d3smfwds9c264y.cloudfront.net, and I tested it to ensure it loads securely for my instructor’s assessment.
+I added a CloudFront distribution named `cloudlaunch` to enhance my website with HTTPS and global caching. I configured it to use the origin `cloudlaunch-site-bucket-edionsenyene.s3-website-us-east-1.amazonaws.com`. I set the viewer protocol policy to redirect HTTP to HTTPS (I confirmed this in the behaviors tab) and set the default root object to `index.html`. The CloudFront URL is https://d3mfvwdsc9264y.cloudfront.net, and I tested it to ensure it loads securely for my instructor’s assessment.
 
 ### My Private Storage Bucket: cloudlaunch-private-bucket
 
@@ -124,7 +124,7 @@ I added an Internet Gateway named `cloudlaunch-igw` and attached it to `cloudlau
 - **Console URL**: I provide https://6038....signin.aws.amazon.com/console for my instructor (I’ll replace the ellipsis with my full account ID).
 - **Account ID**: My account ID is 6038... (I’ll provide the complete ID).
 - **Account Alias**: I might set an alias, but if not, my instructor can use my account ID.
-- **User**: I prepared `cloudlaunch-user` for my instructor’s assessment. It requires a password reset on the first login, and I set this up at 01:49 PM WAT on Sunday, August 24, 2025.
+- **User**: I prepared `cloudlaunch-user` for my instructor’s assessment. It requires a password reset on the first login.
 
 ## My Cleanup Plan
 
